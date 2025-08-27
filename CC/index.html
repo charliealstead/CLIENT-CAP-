@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Client Capital – SMMA VSL</title>
+  <meta name="description" content="High-converting SMMA VSL landing page for Client Capital. Book calls, get leads, and scale your agency." />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- Lucide Icons -->
+  <script type="module">
+    import { replace } from 'https://unpkg.com/lucide@latest/dist/esm/lucide.js';
+    window.addEventListener('DOMContentLoaded', () => replace());
+  </script>
+
+  <style>
+    html, body { height: 100%; }
+    .noise { background-image: url('https://grainy-gradients.vercel.app/noise.svg'); mix-blend-mode: soft-light; opacity: .08; }
+    .card { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 1rem; }
+    .btn-primary { background-image: linear-gradient(to right, #d946ef, #7c3aed); }
+    .btn-primary:hover { filter: brightness(1.1); }
+    .glass { background: rgba(15,23,42,.6); backdrop-filter: blur(14px); border: 1px solid rgba(255,255,255,.12); }
+  </style>
+</head>
+<body class="min-h-full bg-black text-slate-100 selection:bg-fuchsia-500/30 selection:text-white">
+
+  <!-- Animated Background -->
+  <div aria-hidden class="fixed inset-0 -z-10 overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-slate-950 via-slate-900 to-black"></div>
+    <div class="absolute inset-0 noise"></div>
+    <div class="absolute -top-40 -left-40 h-[520px] w-[520px] rounded-full blur-3xl bg-gradient-to-tr from-violet-600/40 via-fuchsia-500/30 to-cyan-400/40 animate-pulse"></div>
+    <div class="absolute -bottom-32 -right-16 h-[480px] w-[480px] rounded-full blur-3xl bg-gradient-to-tr from-emerald-500/30 via-teal-400/30 to-sky-500/30 animate-pulse [animation-delay:1.5s]"></div>
+  </div>
+
+  <!-- Sticky CTA -->
+  <div id="stickyCta" class="fixed inset-x-0 bottom-0 z-40 translate-y-full transition-transform duration-300">
+    <div class="mx-auto container px-4 pb-4">
+      <div class="glass rounded-2xl">
+        <div class="py-3 px-4 md:px-6 flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <span class="text-xs uppercase tracking-wide text-emerald-200 bg-emerald-500/20 border border-emerald-400/20 px-2.5 py-1 rounded-full">Next Step</span>
+            <p class="text-sm md:text-base">Client Capital: Ready to grow your agency.</p>
+          </div>
+          <div class="flex gap-2">
+            <a href="https://calendly.com/YOUR-LINK" target="_blank" class="px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white flex items-center"><i data-lucide="calendar" class="w-4 h-4 mr-2"></i>Book Your Strategy Call</a>
+            <a href="#summary" class="px-4 py-2 rounded-lg border border-white/20 text-slate-100">Get the Summary</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="pt-24 pb-10 text-center">
+    <div class="container mx-auto px-4 max-w-5xl">
+      <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 backdrop-blur border border-white/10 text-slate-200 text-sm">
+        <i data-lucide="sparkles" class="w-4 h-4"></i> Client Capital
+      </span>
+      <h1 class="mt-6 text-4xl md:text-6xl font-semibold leading-tight">Turn Cold Leads into Paying Clients with Proven SMMA Tactics</h1>
+      <p class="mt-4 text-lg md:text-xl text-slate-300">Learn the exact strategy to book calls, generate results fast, and scale your agency.</p>
+    </div>
+  </header>
+
+  <!-- VSL Video Section -->
+  <section class="py-6">
+    <div class="container mx-auto px-4 max-w-4xl">
+      <div class="card overflow-hidden">
+        <div class="relative" style="padding-top:56.25%;">
+          <iframe class="absolute inset-0 w-full h-full" src="https://www.youtube-nocookie.com/embed/nuCjbvdUkxo?rel=0&modestbranding=1&playsinline=1" title="SMMA VSL" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="mt-4 flex justify-center gap-4">
+        <a href="https://calendly.com/YOUR-LINK" target="_blank" class="px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white">Book Your Strategy Call</a>
+        <a href="#summary" class="px-6 py-3 rounded-xl border border-white/20 text-slate-100">Get the Summary</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="proof" class="py-10">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-10">
+        <h3 class="text-2xl md:text-3xl font-semibold">What Our Clients Say</h3>
+        <p class="text-slate-300">Real results from agencies following the system.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="card p-6 text-center">
+          <img src="testimonial1.png" alt="testimonial" class="mx-auto rounded-lg border border-white/20" />
+          <h4 class="mt-3 font-semibold">Client A</h4>
+          <p class="text-slate-400 text-sm">SMMA Owner</p>
+          <p class="mt-3 leading-relaxed">“Booked 10+ calls in the first week using Client Capital’s system.”</p>
+        </div>
+        <div class="card p-6 text-center">
+          <img src="testimonial2.png" alt="testimonial" class="mx-auto rounded-lg border border-white/20" />
+          <h4 class="mt-3 font-semibold">Client B</h4>
+          <p class="text-slate-400 text-sm">Ecom Agency</p>
+          <p class="mt-3 leading-relaxed">“Revenue doubled in 14 days following the strategy.”</p>
+        </div>
+        <div class="card p-6 text-center">
+          <img src="testimonial3.png" alt="testimonial" class="mx-auto rounded-lg border border-white/20" />
+          <h4 class="mt-3 font-semibold">Client C</h4>
+          <p class="text-slate-400 text-sm">Marketing Consultant</p>
+          <p class="mt-3 leading-relaxed">“Clarity, proof stacking, and CTA placement made all the difference.”</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bar Chart Section -->
+  <section class="py-10">
+    <div class="container mx-auto px-4 max-w-4xl">
+      <div class="card p-6">
+        <h3 class="text-xl font-semibold text-center mb-6">Inside Client Capital vs Common SMMA Mistakes</h3>
+        <canvas id="barChart"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-10 border-t border-white/10 mt-8">
+    <div class="container mx-auto px-4 flex items-center justify-between text-slate-400">
+      <p class="text-sm">© Client Capital. All rights reserved.</p>
+      <div class="flex items-center gap-2 text-sm">
+        <i data-lucide="timer-reset" class="w-4 h-4"></i> Built for results
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Sticky CTA
+    const sticky = document.getElementById('stickyCta');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 500) sticky.classList.remove('translate-y-full');
+      else sticky.classList.add('translate-y-full');
+    });
+
+    // Chart.js Bar Chart
+    const ctx = document.getElementById('barChart').getContext('2d');
+    new Chart(ctx, {
+      type: 'bar',
+      data: {
+        labels: ['1-on-1 Consultations', 'Daily Advice', 'Proven Framework', 'Overpromising', 'Skipping Calls', 'Random Cold DMs'],
+        datasets: [
+          {
+            label: 'Good Practices',
+            data: [10, 9, 10, 0, 0, 0],
+            backgroundColor: 'rgba(16, 185, 129, 0.8)',
+            borderRadius: 8
+          },
+          {
+            label: 'Common SMMA Mistakes',
+            data: [0, 0, 0, 6, 5, 4],
+            backgroundColor: 'rgba(239, 68, 68, 0.8)',
+            borderRadius: 8
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          legend: { position: 'top', labels: { color: '#f1f5f9' } },
+        },
+        scales: {
+          x: { ticks: { color: '#f1f5f9' }, grid: { color: 'rgba(255,255,255,0.1)' } },
+          y: { ticks: { color: '#f1f5f9', stepSize: 2 }, grid: { color: 'rgba(255,255,255,0.1)' }, beginAtZero: true }
+        }
+      }
+    });
+  </script>
+
+</body>
+</html>
